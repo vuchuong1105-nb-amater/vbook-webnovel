@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "author": "vbook-user",
+    "description": "Extension webnovel.vn"
+  },
+  "data": [
+    {
+      "name": "Webnovel.vn",
+      "author": "vbook-user",
+      "path": "https://raw.githubusercontent.com/TEN_GITHUB/vbook-webnovel/main/plugin.zip",
+      "version": 2,
+      "source": "https://webnovel.vn",
+      "icon": "https://raw.githubusercontent.com/TEN_GITHUB/vbook-webnovel/main/icon.png",
+      "description": "Đọc truyện trên webnovel.vn",
+      "type": "novel",
+      "locale": "vi_VN"
+    }
+  ]
+}
